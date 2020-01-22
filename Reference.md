@@ -4,4 +4,4 @@ Welcome to the Data_Science_Project wiki!
 
 GAN原理入门： https://www.cnblogs.com/bonelee/p/9166084.html
 
-GAN万字长文综述： https://zhuanlan.zhihu.com/p/58812258
+GAN万字长文综述(有关于隐空间的解释)： https://zhuanlan.zhihu.com/p/58812258
